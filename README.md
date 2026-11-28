@@ -1,2 +1,6 @@
-# cpp-projects
-A collection of beginner C++ programs and practice projects.
+# C++ Projects
+
+This repository contains my C++ programming exercises.
+
+## Project
+- hello_world.cpp: A simple Hello World program.
